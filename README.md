@@ -1,81 +1,168 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm KETHAN SAI VUPPALAPATI</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<h1 align="center">KETHAN SAI VUPPALAPATI</h1>
+<h3 align="center">Medical AI Researcher | Medical Imaging | Surgical Robotics</h3>
 
-## 📌 About Me
-- 💡 Final-year undergraduate researcher living at the intersection of medical imaging and surgical robotics, where CT scans meet needle trajectories meet the question of whether an AI's diagnosis can actually be trusted. My approach to learning is simple: explore first, then go deep — I'd rather understand why a model fails than settle for one that quietly works. Along the way I've run clinical operations across four branches, gotten my hands on real MRI and CT machines, and built path-planning algorithms for an actual surgical robot, which means I've seen medical AI from the clinic floor, the sca
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kethansaiv"><img src="https://www.gitskins.com/api/section/stats?username=kethansaiv&theme=github-dark&mode=dark" alt="kethansaiv's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=kethansaiv&theme=nightowl&hide_border=true&cache_seconds=86400" alt="kethansaiv's GitHub Streak" width="49%" />
+  <a href="https://kethansaiv.vercel.app/">Portfolio</a> •
+  <a href="https://github.com/KethanSaiV">GitHub</a> •
+  <a href="mailto:kethansai.official@gmail.com">Email</a>
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=kethansaiv&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=kethansaiv&theme=github-dark&mode=dark" alt="KETHAN SAI VUPPALAPATI's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=kethansaiv&theme=github-dark&mode=dark" alt="kethansaiv's Activity Graph" />
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 </p>
 
-## 🛠️ Languages & Tools
+## About Me
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+I am a final-year undergraduate researcher in **AI and Medical Engineering** at Sri Ramachandra Institute of Higher Education and Research, working at the intersection of **medical imaging, clinically trustworthy AI, and surgical robotics**.
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+My work spans multimodal CT–MRI registration, medical image reconstruction, explainable deep learning, ultrasound video analysis, and collision-aware needle trajectory planning. I am interested in understanding not only whether a model works, but also when it fails, why it fails, and whether its outputs can be trusted in a clinical workflow.
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+I have experience across clinical imaging, medical image processing, research, and healthcare operations. I am currently a **MedImg Lab Research Intern at IIT Delhi**, contributing to collaborative research with AIIMS.
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+- **Research focus:** Medical image computing, surgical planning, explainable AI, and image-guided intervention.
+- **Education:** B.Tech in AI & Medical Engineering / Data Analytics, SRIHER.
+- **CGPA:** 7.96/10.
+- **Research:** First-author work published in IEEE, with additional conference submissions and ongoing journal research.
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+## Research Interests
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+- Multimodal image registration and fusion, particularly CT–MRI alignment.
+- Collision-aware trajectory planning for minimally invasive interventions.
+- Reconstruction of incomplete or corrupted intraoperative medical images.
+- Explainable and clinically trustworthy AI for diagnosis and procedural planning.
+- Human–machine interaction for sterile surgical environments.
+- Integrating imaging, perception, and planning into surgical robotic systems.
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+## Selected Projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=kethansaiv&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kethansaiv&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=kethansaiv&theme=github-dark&mode=dark" />
-</picture>
+### 1. Mímir — Touchless Imaging for the Sterile Field
 
-<div align="center">
-  <!---->
-</div>
+A gesture-controlled medical imaging workstation designed for sterile clinical environments. It enables contactless DICOM navigation, image processing, and multiplanar 3D visualization. The system is structured to support registration and surgical-planning modules as integrated components.
 
-<p align="center"><sub>KETHAN SAI VUPPALAPATI · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kethansaiv">GitSkins</a></sub></p>
+**Technologies:** Python, PyQt5, MediaPipe, DICOM, MOOSEz
+
+**Repository:** [Gesture-Controlled Medical Imaging Workstation](https://github.com/KethanSaiV/Gesture-Controlled-Medical-Imaging-Workstation)
+
+### 2. When Does MRI Actually Help? A Falsification Study in Cross-Modal CT Inpainting
+
+Investigates whether co-registered MRI provides meaningful improvements when reconstructing corrupted CT images. The study compares an MRI-fused model against a capacity-matched CT-only baseline, uses negative controls and seed replication, and examines reliability-gated multimodal learning.
+
+**Repository:** [Registration-Aware MRI-Guided CT Inpainting](https://github.com/KethanSaiV/Registration-Aware-MRI-Guided-Inpainting-for-Computed-Tomography)
+
+### 3. Charting Safe Passage — Collision-Aware Trajectory Planning for Liver Ablation
+
+A surgical-planning pipeline for identifying candidate needle trajectories toward liver tumors while avoiding major vessels. Anatomical segmentation is used to support collision-aware path search and ranking based on entry angle, vessel avoidance, and target coverage.
+
+**Methods:** MOOSEz, A*, RRT*, cost-function optimization, 3D visualization.
+
+**Repository:** [Anatomy-Aware Needle Path Planner](https://github.com/KethanSaiV/Anatomy-aware-needle-path-planner)
+
+### 4. Accurate but Untrustworthy? Quantifying What Your Cancer Classifier Actually Sees
+
+Evaluates the reliability of explanations produced by breast cancer histopathology classifiers. Four CNN architectures and four explainability methods are compared, with quantitative faithfulness evaluation using the Quantus toolkit.
+
+**Methods:** CNNs, Grad-CAM, Grad-CAM++, LIME, SHAP, Quantus.
+
+**Repository:** [XAI-Driven Breast Cancer Histopathology Classification](https://github.com/KethanSaiV/XAI-Driven-Breast-Cancer-Histopathology-Classification)
+
+### 5. Can AI Read the Bowel Wall? Quantifying Thickness and Blood Flow in Intestinal Ultrasound
+
+An IIT Delhi–AIIMS collaborative research project exploring video-based analysis of intestinal ultrasound. The pipeline aims to track the bowel wall across frames, quantify wall thickness, and identify blood-flow signals relevant to disease activity, with outputs designed for radiologist review.
+
+## Publications & Research Submissions
+
+- **Subject-Specific Dried Blood Droplet Morphology Analysis Using a Hybrid DenseNet201 and Random Forest Approach with XAI Interpretation** — Published in IEEE.  
+  [IEEE Xplore](https://ieeexplore.ieee.org/document/11489414)
+
+- **On the Non-Exchangeability of Synthetic and Real Handwriting OCR Noise: A Matched-Error-Rate Study of Clinical Entity Extraction** — Selected at NIT Goa CARES 2026.  
+  [CARES](https://cares2027.mind-society.org/)
+
+- **Anatomy-Guided Training with Severity-Weighted Loss for Lumbar Foraminal Stenosis Grading on Sagittal MRI: A Multi-Seed Evaluation** — Selected at Medicaps IC4 2027.  
+  [Conference Website](https://ic4.medicaps.ac.in/)
+
+- **Empirical Falsification of Distance and Distinguishability Based Privacy Metrics for Synthetic Mental Health Tabular Data** — Submitted to ICMLDE 2026.
+
+- **What Does MRI Guidance Depend On in Pelvic CT Inpainting?** — Submitted to GBU IEEE IC3ECSBHI 2027.  
+  [Conference Website](https://www.ic3ecsbhi.com/)
+
+- **Beyond Accuracy: Quantitative Explainability and Subtype-Level Diagnostic Analysis for Breast Cancer Histopathology Classification on BreakHis** — Manuscript in preparation for submission to CBM.
 
 ## Experience
 
-**Jumpstartninja Technologies — AI &amp; Cloud Engineering Intern** · 01/04/2024 – 01/06/2024
+| Organization | Role | Period |
+|---|---|---|
+| **IIT Delhi — MedImg Lab** | Research Intern | Dec 2026 – May 2027 |
+| **Physio360 Chennai** | General Manager & Operations Lead (Part-time) | Aug 2024 – Aug 2026 |
+| **Perfint Healthcare Pvt. Ltd.** | Medical Image Processing Engineer Intern | Nov 2025 – Jan 2026 |
+| **Uniscans & Labs** | MRI Clinical Imaging Intern | May 2025 – Jul 2025 |
+| **Jumpstartninja Technologies** | AI & Cloud Engineering Intern | Apr 2024 – Jun 2024 |
 
-**Uniscans &amp; Labs — MRI Clinical Imaging Intern** · 01/05/2025 – 01/07/2025
+## Education
 
-**Perfint Healthcare Pvt Ltd. — Medical Image Processing Engineer (Intern)** · 26/11/2025 – 31/01/2026
+**B.Tech — AI & Medical Engineering / Data Analytics**
 
-**Physio360Chennai — General Manager &amp; Operations Lead (Part-time)** · 10/08/2024 – 11/08/2026
+Sri Ramachandra Institute of Higher Education and Research, Chennai
 
-**Indian Institute Of Technology Delhi (IITD) — MedImg Lab Research Intern** · 01/12/2026 – 31/05/2027
+July 2023 – Present
 
-**Education**
+**CGPA:** 7.96/10
 
-- Bachelors in AI &amp; Medical Engineering / Data analytics — Sri Ramchandra Institute Of Higher Education And Research (07/07/2023 – Current)
+## Technical Skills
 
-**Projects**
+**Medical Image Computing**
+- DICOM and NIfTI processing
+- CT–MRI multimodal image registration
+- Registration evaluation metrics and mutual-information-based optimization
+- Medical image preprocessing, visualization, and reconstruction
 
-- **Mimir - Touchless Imaging for the Sterile Field** — Built to strip the keyboard out of the OR entirely , a workstation controlled purely by hand gestures for sterile clinical settings. A gesture-recognition layer drives DICOM navigation, image processing, and multi-planar
-- **When Does MRI Actually Help? A Falsification Study in Cross-Modal CT Inpainting** — Set out to test whether a co-registered MRI genuinely sharpens a model's guesses when reconstructing damaged CT scans or just looks convincing. Pitted an MRI-fused model against a capacity-matched CT-only baseline, stres
-- **Charting Safe Passage: Collision-Aware Trajectory Planning for Liver Ablation** — Engineered to chart the safest possible route for a needle threading toward a liver tumor, weaving around major vessels along the way. Anatomical segmentation via MOOSEz feeds a collision-aware trajectory search (A*, RRT
-- **Accurate but Untrustworthy? Quantifying What Your Cancer Classifier Actually See** — Interrogated a deceptively simple question: is the most accurate cancer-detection model also the most honest one? Four CNN architectures were pitted against four explainability methods, with the Quantus toolkit brought i
-- **Can AI Read the Bowel Wall? Quantifying Thickness and Blood Flow in Intestinal U** — Ultrasound shows inflamed bowel without radiation or a scope, but what it reveals depends heavily on who is holding the probe. This IIT Delhi and AIIMS collaboration aims to make that reading more consistent: a video-bas
+**AI, Deep Learning & Explainability**
+- Convolutional neural networks and transfer learning
+- Medical image classification
+- Explainable AI: Grad-CAM, Grad-CAM++, LIME, and SHAP
+- Quantitative explanation evaluation with Quantus
+
+**Surgical Planning & Optimization**
+- Collision-aware needle path planning
+- Geometric constraints and safety filtering
+- A*, RRT*, and optimization-based trajectory planning
+- 3D visualization for intervention planning
+
+**Tools & Technologies**
+- Python, PyTorch, TensorFlow
+- SimpleITK, 3D Slicer, ITK-SNAP, MOOSEz
+- NumPy, Pandas, SciPy, scikit-learn, OpenCV, Matplotlib
+- MediaPipe, Git
+
+## Experience & Recognition
+
+- **Winner — BIOMUTANTZ'26**, Chennai Institute of Technology (20 February 2026).
+- **Runner-up — "Sorcerer's Realm" Paper Presentation**, UPAGRAHA, Sri Venkateswara College of Engineering (26 February 2026).
+- **Class Representative, SRIHER** — Four consecutive years.
+
+## Languages
+
+- Telugu — Native
+- English — C1 writing; C2 listening, reading, and speaking
+- Tamil — B2 reading and writing; C2 listening and speaking
+- Hindi — B2 writing; C2 listening, reading, and speaking
+- German — A1
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KethanSaiV&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub statistics" />
+  <img src="https://streak-stats.demolab.com?user=KethanSaiV&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KethanSaiV&layout=compact&theme=github_dark&hide_border=true" height="140" alt="Top languages" />
+</p>
+
+## Connect
+
+<p align="center">
+  <a href="https://kethansaiv.vercel.app/">Portfolio</a> •
+  <a href="https://github.com/KethanSaiV">GitHub</a> •
+  <a href="mailto:kethansai.official@gmail.com">kethansai.official@gmail.com</a>
+</p>
